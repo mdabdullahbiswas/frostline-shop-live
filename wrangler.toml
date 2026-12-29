@@ -1,0 +1,16 @@
+# FROSTLINE — Cloudflare Pages + D1
+name = "frostline-shop"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# D1 database binding. The Pages Function reads it as env.DB.
+# Replace database_id with the real ID after creating the database:
+#   wrangler d1 create frostline-shop
+# (Or bind it in the dashboard: Pages project > Settings > Bindings > D1,
+#  variable name DB — then this block is only for local `wrangler pages dev`.)
+[[d1_databases]]
+binding = "DB"
+database_name = "frostline-shop"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+migrations_dir = "migrations"
