@@ -670,7 +670,7 @@ export function App() {
               const TrustIcon = [Truck, RefreshCcw, ShieldCheck][i] ?? Truck;
               return (
                 <div key={item.title} className="flex h-full flex-col items-center rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-2 py-4 text-center">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[var(--bg)] text-[var(--accent)]"><TrustIcon size={19} strokeWidth={1.8} /></span>
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[var(--bg)] text-[var(--accent)]"><TrustIcon size={19} strokeWidth={1.8} /></span>
                   <p className="mt-2 text-[13px] font-bold leading-tight">{item.title}</p>
                   <p className="mt-0.5 text-[11px] leading-tight text-[var(--dim)]">{item.sub}</p>
                 </div>
@@ -783,7 +783,7 @@ export function App() {
                 const WhyIcon = [BadgeCheck, ShieldCheck, RefreshCcw, Banknote][i] ?? BadgeCheck;
                 return (
                   <div key={f.title} className="flex h-full flex-col rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[var(--bg)] text-[var(--accent)]"><WhyIcon size={19} strokeWidth={1.8} /></span>
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[var(--bg)] text-[var(--accent)]"><WhyIcon size={19} strokeWidth={1.8} /></span>
                     <p className="mt-2.5 text-sm font-bold leading-snug">{f.title}</p>
                     <p className="mt-1 text-[13px] leading-relaxed text-[var(--dim)]">{f.sub}</p>
                   </div>
@@ -810,7 +810,7 @@ export function App() {
                     const PromiseIcon = [BadgeCheck, ShieldCheck, RefreshCcw][i] ?? BadgeCheck;
                     return (
                       <div key={r.title} className="flex h-full flex-col rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4">
-                        <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[var(--bg)] text-[var(--accent)]"><PromiseIcon size={19} strokeWidth={1.8} /></span>
+                        <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[var(--bg)] text-[var(--accent)]"><PromiseIcon size={19} strokeWidth={1.8} /></span>
                         <p className="mt-2.5 text-sm font-bold leading-snug">{r.title}</p>
                         <p className="mt-1 flex-1 text-[13px] leading-relaxed text-[var(--dim)]">{r.text}</p>
                       </div>
@@ -1072,31 +1072,31 @@ function Footer({ t, onPage, onCategory, onTrack, onAdmin, onHome }: {
   const link = "footer-link text-sm text-[var(--dim)]";
   return (
     <footer className="border-t border-[var(--border)] bg-[var(--surface)]">
-      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-x-4 gap-y-8 px-4 py-10 lg:grid-cols-5">
+      <div className="mx-auto grid max-w-6xl grid-cols-2 gap-x-4 gap-y-6 px-4 py-6 lg:grid-cols-5">
         <div className="col-span-2 lg:col-span-2">
           <button type="button" onClick={onHome} className="text-left leading-none" aria-label={t.homeLabel}>
             <span className="block text-xl font-extrabold tracking-[0.18em]">FROSTLINE</span>
             <span className="mt-1 block text-[11px] font-medium text-[var(--dim)]">{t.logoSub}</span>
           </button>
-          <p className="mt-3.5 max-w-sm text-sm leading-relaxed text-[var(--dim)]">{t.footerAbout}</p>
-          <div className="mt-4 flex items-center gap-2.5">
-            <button type="button" onClick={() => onPage("contact")} aria-label={`WhatsApp — ${t.navContact}`} className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] bg-white">
+          <p className="mt-2.5 max-w-sm text-[13px] leading-snug text-[var(--dim)]">{t.footerAbout}</p>
+          <div className="mt-3 flex items-center gap-2">
+            <button type="button" onClick={() => onPage("contact")} aria-label={`WhatsApp — ${t.navContact}`} className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border)] bg-white">
               <BrandIcon icon={siWhatsapp} size={20} />
             </button>
-            <button type="button" onClick={() => onPage("contact")} aria-label={`Facebook — ${t.navContact}`} className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] bg-white">
+            <button type="button" onClick={() => onPage("contact")} aria-label={`Facebook — ${t.navContact}`} className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border)] bg-white">
               <BrandIcon icon={siFacebook} size={20} />
             </button>
-            <button type="button" onClick={() => onPage("contact")} aria-label={`Instagram — ${t.navContact}`} className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] bg-white">
+            <button type="button" onClick={() => onPage("contact")} aria-label={`Instagram — ${t.navContact}`} className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border)] bg-white">
               <BrandIcon icon={siInstagram} size={20} />
             </button>
-            <button type="button" onClick={() => onPage("contact")} aria-label={`YouTube — ${t.navContact}`} className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] bg-white">
+            <button type="button" onClick={() => onPage("contact")} aria-label={`YouTube — ${t.navContact}`} className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border)] bg-white">
               <BrandIcon icon={siYoutube} size={20} />
             </button>
           </div>
         </div>
         <nav aria-label={t.footerShop}>
           <h3 className={heading}>{t.footerShop}</h3>
-          <ul className="mt-3 space-y-1">
+          <ul className="mt-2 space-y-0.5">
             {CATEGORIES.slice(1).map((c) => (
               <li key={c}><button type="button" onClick={() => onCategory(c)} className={link}>{t.categories[c] ?? c}</button></li>
             ))}
@@ -1105,7 +1105,7 @@ function Footer({ t, onPage, onCategory, onTrack, onAdmin, onHome }: {
         </nav>
         <nav aria-label={t.footerCare}>
           <h3 className={heading}>{t.footerCare}</h3>
-          <ul className="mt-3 space-y-1">
+          <ul className="mt-2 space-y-0.5">
             <li><button type="button" onClick={onTrack} className={link}>{t.tracking}</button></li>
             <li><button type="button" onClick={() => onPage("returns")} className={link}>{t.pages("", "", "").returns.title}</button></li>
             <li><button type="button" onClick={() => onPage("delivery")} className={link}>{t.pages("", "", "").delivery.title}</button></li>
@@ -1115,25 +1115,25 @@ function Footer({ t, onPage, onCategory, onTrack, onAdmin, onHome }: {
         </nav>
         <nav aria-label={t.footerPolicies} className="col-span-2 lg:col-span-1">
           <h3 className={heading}>{t.footerPolicies}</h3>
-          <ul className="mt-3 grid grid-cols-2 gap-x-4 lg:block lg:space-y-1">
+          <ul className="mt-2 grid grid-cols-2 gap-x-4 lg:block lg:space-y-0.5">
             <li><button type="button" onClick={() => onPage("refund")} className={link}>{t.pages("", "", "").refund.title}</button></li>
             <li><button type="button" onClick={() => onPage("privacy")} className={link}>{t.pages("", "", "").privacy.title}</button></li>
             <li><button type="button" onClick={() => onPage("terms")} className={link}>{t.pages("", "", "").terms.title}</button></li>
             <li><button type="button" onClick={() => onPage("about")} className={link}>{t.navAbout}</button></li>
           </ul>
-          <p className="mt-4 flex items-center gap-1.5 text-sm text-[var(--dim)]"><MapPin size={15} strokeWidth={1.8} className="shrink-0" /> {t.addressLine}</p>
-          <p className="mt-1.5 flex items-center gap-1.5 text-sm text-[var(--dim)]"><Clock size={15} strokeWidth={1.8} className="shrink-0" /> {t.supportHours}</p>
+          <p className="mt-3 flex items-center gap-1.5 text-[13px] text-[var(--dim)]"><MapPin size={15} strokeWidth={1.8} className="shrink-0" /> {t.addressLine}</p>
+          <p className="mt-1 flex items-center gap-1.5 text-[13px] text-[var(--dim)]"><Clock size={15} strokeWidth={1.8} className="shrink-0" /> {t.supportHours}</p>
         </nav>
       </div>
       <div className="border-t border-[var(--border)]">
-        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-5 pb-safe sm:flex-row sm:items-center sm:justify-between">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-3.5 pb-safe sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-center gap-3">
             <span className="text-xs font-bold uppercase tracking-wide text-[var(--dim)]">{t.paymentMethods}</span>
             <span className="flex items-center gap-2">
-              <span className="flex h-9 w-12 items-center justify-center rounded-lg border border-[var(--border)] bg-white"><PaymentMark kind="bkash" height={18} /></span>
-              <span className="flex h-9 w-12 items-center justify-center rounded-lg border border-[var(--border)] bg-white"><PaymentMark kind="nagad" height={20} /></span>
-              <span className="flex h-9 w-12 items-center justify-center rounded-lg border border-[var(--border)] bg-white"><PaymentMark kind="rocket" height={18} /></span>
-              <span className="flex h-9 w-12 items-center justify-center rounded-lg border border-[var(--border)] bg-white" title={t.codLabel}><Banknote size={20} strokeWidth={1.8} className="text-green-700" /></span>
+              <span className="flex h-8 w-11 items-center justify-center rounded-lg border border-[var(--border)] bg-white"><PaymentMark kind="bkash" height={18} /></span>
+              <span className="flex h-8 w-11 items-center justify-center rounded-lg border border-[var(--border)] bg-white"><PaymentMark kind="nagad" height={20} /></span>
+              <span className="flex h-8 w-11 items-center justify-center rounded-lg border border-[var(--border)] bg-white"><PaymentMark kind="rocket" height={18} /></span>
+              <span className="flex h-8 w-11 items-center justify-center rounded-lg border border-[var(--border)] bg-white" title={t.codLabel}><Banknote size={20} strokeWidth={1.8} className="text-green-700" /></span>
             </span>
           </div>
           <p className="flex items-center gap-4 text-xs text-[var(--dim)]">
@@ -1258,11 +1258,11 @@ function InfoPage({ pageKey, t, amounts, onBack, onPage, contact, setContact, co
             <p className="mt-2 flex items-center gap-2 text-sm"><Clock size={16} strokeWidth={1.8} className="shrink-0 text-[var(--accent)]" /> {t.supportHours}</p>
             <p className="mt-4 text-xs font-bold uppercase tracking-wide text-[var(--dim)]">{t.paymentMethods}</p>
             <div className="mt-2"><PaymentRow t={t} compact /></div>
-            <div className="mt-4 flex items-center gap-2.5">
-              <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] bg-white"><BrandIcon icon={siWhatsapp} size={20} /></span>
-              <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] bg-white"><BrandIcon icon={siFacebook} size={20} /></span>
-              <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] bg-white"><BrandIcon icon={siInstagram} size={20} /></span>
-              <span className="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border)] bg-white"><BrandIcon icon={siYoutube} size={20} /></span>
+            <div className="mt-3 flex items-center gap-2">
+              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border)] bg-white"><BrandIcon icon={siWhatsapp} size={20} /></span>
+              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border)] bg-white"><BrandIcon icon={siFacebook} size={20} /></span>
+              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border)] bg-white"><BrandIcon icon={siInstagram} size={20} /></span>
+              <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[var(--border)] bg-white"><BrandIcon icon={siYoutube} size={20} /></span>
             </div>
           </section>
         </div>

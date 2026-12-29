@@ -166,7 +166,7 @@ body {
 .icon-btn:hover { background: var(--bg); }
 .icon-btn:active { transform: scale(.94); }
 .icon-btn:focus-visible { outline: 3px solid color-mix(in srgb, var(--accent) 45%, transparent); outline-offset: 2px; }
-.footer-link { display: inline-flex; align-items: center; min-height: 2rem; padding: .2rem 0; text-align: left; }
+.footer-link { display: inline-flex; align-items: center; min-height: 1.55rem; padding: .1rem 0; font-size: 13px; text-align: left; }
 .footer-link:hover { color: var(--accent); }
 details.faq > summary { list-style: none; cursor: pointer; }
 details.faq > summary::-webkit-details-marker { display: none; }
