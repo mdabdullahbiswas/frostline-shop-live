@@ -1,0 +1,251 @@
+[
+ {
+  "slug": "hoodie-black",
+  "name": "কালো প্রিমিয়াম হুডি",
+  "category": "হুডি",
+  "price": 1250,
+  "comparePrice": 1590,
+  "colors": [
+   "কালো",
+   "চারকোল",
+   "নেভি"
+  ],
+  "fabric": "400 GSM কটন ফ্লিস, ভেতরে ব্রাশড",
+  "description": "মোটা ফ্লিস কাপড়, ক্যাঙ্গারু পকেট আর রিবড কাফ — ঢাকার শীতের জন্য একদম ঠিকঠাক ওজন।",
+  "stock": {
+   "M": 14,
+   "L": 9,
+   "XL": 3,
+   "XXL": 0
+  },
+  "imageKey": "hoodie-black"
+ },
+ {
+  "slug": "hoodie-olive",
+  "name": "অলিভ ওভারসাইজ হুডি",
+  "category": "হুডি",
+  "price": 1150,
+  "comparePrice": 1450,
+  "colors": [
+   "অলিভ",
+   "খাকি",
+   "কালো"
+  ],
+  "fabric": "380 GSM কটন ফ্লিস",
+  "description": "ঢিলেঢালা ফিট, ড্রপ শোল্ডার — জিন্স বা কার্গোর সঙ্গে সহজে মানিয়ে যায়।",
+  "stock": {
+   "M": 11,
+   "L": 12,
+   "XL": 6,
+   "XXL": 2
+  },
+  "imageKey": "hoodie-olive"
+ },
+ {
+  "slug": "hoodie-navy-zip",
+  "name": "নেভি জিপার হুডি",
+  "category": "হুডি",
+  "price": 1350,
+  "comparePrice": null,
+  "colors": [
+   "নেভি",
+   "কালো",
+   "ধূসর"
+  ],
+  "fabric": "360 GSM ফ্রেঞ্চ টেরি, YKK জিপার",
+  "description": "সামনে পুরো জিপার, দুই পাশে পকেট — অফিস বা ক্লাসে যাওয়ার পথে হালকা শীতে সেরা।",
+  "stock": {
+   "M": 8,
+   "L": 10,
+   "XL": 5,
+   "XXL": 4
+  },
+  "imageKey": "hoodie-navy-zip"
+ },
+ {
+  "slug": "jacket-puffer-black",
+  "name": "কালো পাফার জ্যাকেট",
+  "category": "জ্যাকেট",
+  "price": 2450,
+  "comparePrice": 2990,
+  "colors": [
+   "কালো",
+   "নেভি"
+  ],
+  "fabric": "প্যাডেড পলিয়েস্টার, পানি-প্রতিরোধী শেল",
+  "description": "হালকা কিন্তু প্রচণ্ড গরম — উত্তরাঞ্চলের কনকনে শীতেও চলবে। ভাঁজ করে ব্যাগে রাখা যায়।",
+  "stock": {
+   "M": 6,
+   "L": 4,
+   "XL": 2,
+   "XXL": 1
+  },
+  "imageKey": "jacket-puffer-black"
+ },
+ {
+  "slug": "jacket-parka-blue",
+  "name": "নীল পারকা জ্যাকেট",
+  "category": "জ্যাকেট",
+  "price": 2250,
+  "comparePrice": 2690,
+  "colors": [
+   "রয়্যাল ব্লু",
+   "কালো"
+  ],
+  "fabric": "প্যাডেড শেল, ফ্লিস-লাইনড কলার",
+  "description": "লম্বা কাট, বড় পকেট আর উঁচু কলার — বাতাস ঢোকার কোনো সুযোগ নেই।",
+  "stock": {
+   "M": 5,
+   "L": 7,
+   "XL": 3,
+   "XXL": 0
+  },
+  "imageKey": "jacket-parka-blue"
+ },
+ {
+  "slug": "jacket-bomber-olive",
+  "name": "অলিভ বোমার জ্যাকেট",
+  "category": "জ্যাকেট",
+  "price": 1950,
+  "comparePrice": null,
+  "colors": [
+   "অলিভ",
+   "কালো",
+   "খাকি"
+  ],
+  "fabric": "কটন টুইল, কুইল্টেড লাইনিং",
+  "description": "ক্লাসিক বোমার লুক, ভেতরে নরম কুইল্টিং — স্টাইল আর গরম দুটোই।",
+  "stock": {
+   "M": 9,
+   "L": 8,
+   "XL": 4,
+   "XXL": 3
+  },
+  "imageKey": "jacket-bomber-olive"
+ },
+ {
+  "slug": "sweatshirt-maroon",
+  "name": "মেরুন সোয়েটশার্ট",
+  "category": "সোয়েটশার্ট",
+  "price": 950,
+  "comparePrice": 1190,
+  "colors": [
+   "মেরুন",
+   "কালো",
+   "নেভি"
+  ],
+  "fabric": "320 GSM কটন ফ্লিস",
+  "description": "রাউন্ড নেক, নরম ভেতর — প্রতিদিনের ব্যবহারের জন্য আরামদায়ক।",
+  "stock": {
+   "M": 16,
+   "L": 13,
+   "XL": 7,
+   "XXL": 5
+  },
+  "imageKey": "sweatshirt-maroon"
+ },
+ {
+  "slug": "sweatshirt-charcoal",
+  "name": "চারকোল সোয়েটশার্ট",
+  "category": "সোয়েটশার্ট",
+  "price": 890,
+  "comparePrice": null,
+  "colors": [
+   "চারকোল",
+   "ধূসর",
+   "কালো"
+  ],
+  "fabric": "300 GSM কটন ব্লেন্ড",
+  "description": "হালকা শীতে টি-শার্টের ওপরে পরার জন্য পারফেক্ট লেয়ার।",
+  "stock": {
+   "M": 18,
+   "L": 2,
+   "XL": 9,
+   "XXL": 6
+  },
+  "imageKey": "sweatshirt-charcoal"
+ },
+ {
+  "slug": "sweater-navy",
+  "name": "নেভি নিট সোয়েটার",
+  "category": "সোয়েটার",
+  "price": 1450,
+  "comparePrice": 1750,
+  "colors": [
+   "নেভি",
+   "কালো",
+   "মেরুন"
+  ],
+  "fabric": "অ্যাক্রিলিক-উল ব্লেন্ড নিট",
+  "description": "স্মার্ট ফিট, অফিস বা অনুষ্ঠানে শার্টের ওপরে দারুণ মানায়।",
+  "stock": {
+   "M": 7,
+   "L": 6,
+   "XL": 3,
+   "XXL": 2
+  },
+  "imageKey": "sweater-navy"
+ },
+ {
+  "slug": "sweater-cream",
+  "name": "ক্রিম কেবল-নিট সোয়েটার",
+  "category": "সোয়েটার",
+  "price": 1550,
+  "comparePrice": null,
+  "colors": [
+   "ক্রিম",
+   "বেজ",
+   "ধূসর"
+  ],
+  "fabric": "কেবল-নিট অ্যাক্রিলিক, নরম হাতল",
+  "description": "প্রিমিয়াম কেবল বুনন — ছবিতে যেমন, হাতে নিলে আরও ভালো লাগবে।",
+  "stock": {
+   "M": 5,
+   "L": 4,
+   "XL": 2,
+   "XXL": 0
+  },
+  "imageKey": "sweater-cream"
+ },
+ {
+  "slug": "sweater-turtleneck-grey",
+  "name": "ধূসর টার্টলনেক সোয়েটার",
+  "category": "সোয়েটার",
+  "price": 1250,
+  "comparePrice": 1490,
+  "colors": [
+   "ধূসর",
+   "কালো",
+   "নেভি"
+  ],
+  "fabric": "রিবড নিট, স্ট্রেচ ফিট",
+  "description": "গলা ঢাকা টার্টলনেক — মাফলার ছাড়াই গলা গরম থাকবে।",
+  "stock": {
+   "M": 10,
+   "L": 9,
+   "XL": 5,
+   "XXL": 3
+  },
+  "imageKey": "sweater-turtleneck-grey"
+ },
+ {
+  "slug": "jacket-denim",
+  "name": "ডেনিম ট্রাকার জ্যাকেট",
+  "category": "জ্যাকেট",
+  "price": 1850,
+  "comparePrice": 2190,
+  "colors": [
+   "ইন্ডিগো ব্লু",
+   "কালো"
+  ],
+  "fabric": "12 oz ডেনিম, মেটাল বোতাম",
+  "description": "শক্তপোক্ত ডেনিম, বুকের পকেটসহ ক্লাসিক ট্রাকার কাট — বছর বছর চলবে।",
+  "stock": {
+   "M": 8,
+   "L": 6,
+   "XL": 4,
+   "XXL": 2
+  },
+  "imageKey": "jacket-denim"
+ }
+]
