@@ -12,5 +12,5 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "DB"
 database_name = "frostline-shop"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "454131e9-5167-4421-bf7f-c902bcdd005a"
 migrations_dir = "migrations"
